@@ -1,0 +1,33 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# Logs
+*.log
+
+# Eclipse files
+.project
+.classpath
+.settings/
+.metadata/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# TestNG reports
+test-output/
+surefire-reports/
+
+# Extent Report
+ExtentReport.html
+
+# Appium logs
+appium.log
+
+# Temporary files
+*.tmp
